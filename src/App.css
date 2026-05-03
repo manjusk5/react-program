@@ -1,0 +1,76 @@
+.counter-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.counter-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.counter-card h1 {
+  margin: 0 0 0.5rem;
+  color: #111827;
+  font-size: 1.8rem;
+}
+
+.count-label {
+  margin: 0;
+  color: #6b7280;
+}
+
+.count-value {
+  margin: 0.75rem 0 1.5rem;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1d4ed8;
+}
+
+.button-group {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.button-group button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.button-group button:nth-child(1) {
+  background: #16a34a;
+}
+
+.button-group button:nth-child(2) {
+  background: #dc2626;
+}
+
+.button-group button:nth-child(3) {
+  background: #4b5563;
+}
+
+.button-group button:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.limit-message {
+  margin: 1rem 0 0;
+  color: #b91c1c;
+  font-weight: 600;
+}
